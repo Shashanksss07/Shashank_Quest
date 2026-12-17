@@ -10,11 +10,16 @@ The landing page uses the embedded Three.js r160 renderer. Walk through the door
 
 - Drag to orbit. Use the wheel or pinch to zoom.
 - Choose a **+** or tap an object for a close-up, then open its app. The arrows cycle through all nine views, including objects outside the current crop.
-- The framed Kashi print opens Darshan Labs, the notebook opens Smart Notes, and the clock shows Indian Standard Time and opens My journey.
+- Select the walnut frame to inspect the Kashi print. Tap the picture again or use **View print** for the full artwork. Close it with × or Escape. The Darshan Labs desktop app also offers **View Kashi print**.
+- The notebook opens Smart Notes. The clock shows Indian Standard Time and opens My journey.
 - Use the sun or moon button to change the lighting. Web Audio ambience is opt-in. Haptics are available on devices with vibration support.
 - Keyboard controls include left and right arrows to change objects, + and − to zoom, Escape to step back, and 0 to reset the room.
 
 The renderer caps pixel count and reuses shadow maps between foliage updates. Reduced motion skips the entry, camera flights and ambient animation. The desktop remains accessible when WebGL is unavailable.
+
+## Artwork
+
+The 1024 × 1536 Darshan Labs print is embedded once in the `#kashi-print` image. The 3D frame and the full-screen viewer share this image. When replacing the artwork, use a 2:3 portrait and update the alt text.
 
 ## Running locally
 
